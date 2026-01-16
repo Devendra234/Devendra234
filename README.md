@@ -1,5 +1,7 @@
 # 💫 About Me:
-im currently working as co-founder,web developer,digital marketer at techfly.cloud<br>im had skills in web development including standard html, css , js to modern next,react, node, express,talwind etc <br>i had digital marketing skills also including ads, emails,social media seo<br>curently im looking for job in this fields with high salary and after having this skills i am learni<br>more skills day by day 
+I am a versatile developer and designer who enjoys building meaningful digital products. I work across frontend and backend development, UI/UX design, SEO, ad campaigns, and digital marketing to create digital experiences that are easy to use and effective. With experience in Java and modern web technologies, I build fast, reliable, and scalable applications. I focus on clean design, smooth user experience, and smart marketing strategies so the products I create not only work well but also reach the right audience and deliver real results.
+
+
 
 
 ## 🌐 Socials:
